@@ -1,0 +1,45 @@
+{
+  "name": "USE PLAYER by Joseph MR",
+  "short_name": "USE PLAYER",
+  "description": "Ultra-powerful offline media player — Music, Video, Photos, PDF, OCR, AI. 100% local PWA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0a0f",
+  "theme_color": "#8b5cf6",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["music", "video", "utilities", "productivity", "multimedia"],
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "الموسيقى", "short_name": "موسيقى", "url": "/?view=music" },
+    { "name": "الفيديوهات", "short_name": "فيديو", "url": "/?view=videos" },
+    { "name": "قوائم التشغيل", "short_name": "قوائم", "url": "/?view=playlists" },
+    { "name": "المساعد الذكي", "short_name": "المساعد", "url": "/?view=assistant" }
+  ],
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "audio/*": [".mp3", ".wav", ".flac", ".m4a", ".ogg", ".aac"],
+        "video/*": [".mp4", ".webm", ".mkv", ".mov", ".avi"],
+        "image/*": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif"],
+        "application/pdf": [".pdf"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+module.exports=[24361,(a,b,c)=>{b.exports=a.x("util",()=>require("util"))},66770,a=>{"use strict";var b=a.i(35290);a.i(52866);var c=a.i(57841),d=a.i(1e3),e=a.i(80269);let f=(0,b.default)("music-metadata:parser:ID3");class g extends d.f{async parse(){try{await this.parseAudioData(),this.options.skipPostHeaders&&this.metadata.hasAny()||await new e.R(this.metadata,this.tokenizer,this.options).parse(),this.finalize()}catch(a){if(a instanceof c.P)f("End-of-stream");else throw a}}finalize(){}}a.s(["f",0,g])}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1j16upjuw9r2d._.js.map
